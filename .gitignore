@@ -1,0 +1,48 @@
+# Ignore the Virtual Environment (The 35k files)
+venv/
+env/
+.venv/
+
+# Ignore Secrets (CRITICAL)
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore local databases and dbt artifacts
+*.duckdb
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+logs/
+
+# Ignore OS files
+.DS_Store
+# dbt local user cookie
+dbt/.user.yml
+.tmp_dagster_home_*/
+
+# === Secrets & credentials (auto-added by batch manager) ===
+.env
+*.env
+*.env.*
+.env.local
+.env.production
+.env.staging
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+secrets.yaml
+secrets.yml
+credentials.json
+service-account*.json
+terraform.tfvars
+terraform.tfvars.json
+.kubeconfig
+kubeconfig
+# === End secrets ===
